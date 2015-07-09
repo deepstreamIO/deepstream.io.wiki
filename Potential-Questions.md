@@ -6,7 +6,7 @@ Q: I understand that the DeepStream client library is used in the browser and on
 
 Q: Is it possible to monitor or intercept any kind of message on the server? Is canPerformAction currently the only way to realize this? Or does the client API support client.on("message").
 
-Q: The DeepStream client library seems to be used in the browser and in NodeJS. What's up with that? Why would I want to use a client library on the server? A: Scalable modules.
+Q: The DeepStream client library seems to be used in the browser frontend and in NodeJS on the backend. What's up with that? Why would I want to use a client library on the server? A: Scalable modules.
 
 Q: Potentially there will be a lot of security handling code to implement inside canPerformAction on the server. Has anyone written a plugin for permissions and canPerformAction?
 
