@@ -9,3 +9,5 @@ Q: Is it possible to monitor or intercept any kind of message on the server? Is 
 Q: The DeepStream client library seems to be used in the browser and in NodeJS. What's up with that? Why would I want to use a client library on the server? A: Scalable modules.
 
 Q: Potentially there will be a lot of security handling code to implement inside canPerformAction on the server. Has anyone written a plugin for permissions and canPerformAction?
+
+Q: As I create new records using record.getRecord(), do they automatically get added to lists or do I have to use list.addEntry to manually add it?
