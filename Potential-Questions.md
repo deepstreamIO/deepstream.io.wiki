@@ -1,0 +1,11 @@
+This is a list of questions that new users could potentially raise when working with DeepStream.
+
+Q: The tutorial states it's best to use UIDs as record identifiers. If I use a UID as the record identifier for a user instead of username, what's the best way to lookup that user record during authentication? The reason for asking is because the main search plugin seems to be specific to RethinkDB.
+
+Q: I understand that the DeepStream client library is used in the browser and on the server. How can I keep server-side event messaging private among agents on the NodeJS side without these messages being exposed to all of the browser clients?
+
+Q: Is it possible to monitor or intercept any kind of message on the server? Is canPerformAction currently the only way to handle this?
+
+Q: The DeepStream client library seems to be used in the browser and in NodeJS. What's up with that? Why would I want to use a client library on the server? A: Scalable modules.
+
+Q: Potentially there will be a lot of security handling code to implement inside canPerformAction on the server. Has anyone written a plugin for permissions and canPerformAction?
