@@ -12,6 +12,6 @@ Q: Potentially there will be a lot of security handling code to implement inside
 
 Q: As I create new records using record.getRecord(), do they automatically get added to lists or do I have to use list.addEntry to manually add it?
 
-Q: Why do lists contain references to record identifiers instead of references to actual records themselves?
+Q: Why do lists contain references to record identifiers instead of actual records themselves?
 
 Q: How do I go about locking down my DeepStream server later so that clients can not create arbitrary tables in the database when records are created.
