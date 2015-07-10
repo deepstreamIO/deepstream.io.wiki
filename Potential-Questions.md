@@ -15,3 +15,5 @@ Q: As I create new records using record.getRecord(), do they automatically get a
 Q: Why do lists contain references to record identifiers instead of actual records themselves?
 
 Q: How do I go about locking down my DeepStream server later so that clients can not create arbitrary tables in the database when records are created.
+
+Q: When I create a new record, why does DeepStream emit a create_or_read action instead of seperate actions for create or read?
