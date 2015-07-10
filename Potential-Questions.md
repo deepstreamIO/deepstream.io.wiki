@@ -16,4 +16,4 @@ Q: Why do lists contain references to record identifiers instead of actual recor
 
 Q: How do I go about locking down my DeepStream server later so that clients can not create arbitrary tables in the database when records are created.
 
-Q: When I create a new record, why does DeepStream emit a create_or_read action instead of seperate actions for create or read?
+Q: When I create a new record, why does DeepStream emit a create_or_read action instead of separate actions for create or read? I would like to enforce that a specific client is not permitted to create new records. How can I do this is I never see the ACTIONS.CREATE actions being called?
