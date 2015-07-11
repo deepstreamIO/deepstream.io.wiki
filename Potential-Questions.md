@@ -17,3 +17,5 @@ Q: Why do lists contain references to record identifiers instead of actual recor
 Q: How do I go about locking down my DeepStream server later so that clients can not create arbitrary tables in the database when records are created.
 
 Q: When I create a new record, why does DeepStream emit a create_or_read action instead of separate actions for create or read? I would like to enforce that a specific client is not permitted to create new records. How can I do this is I never see the ACTIONS.CREATE actions being called?
+
+Q: I see a message in the Node console: "You can catch all deepstream errors by subscribing to the error event." It had actually encountered an ACK_TIMEOUT error. But why does this cause the server to crash? If I truly need to catch this error to prevent the server from crashing, do I need to catch the error in every client connection or do I catch it on the server somehow?
