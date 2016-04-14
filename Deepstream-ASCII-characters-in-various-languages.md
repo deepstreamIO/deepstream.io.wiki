@@ -4,6 +4,7 @@ Deepstream depends on two ASCII print-control [characters](https://deepstream.io
 | :-------------: |:-------------:| :-----:|
 | ASCII Character Code | 30 (`^^`) | 31 (`^_`) |
 | JavaScript | `String.fromCharCode(30)` | `String.fromCharCode(31)` |
+| Go (golang) | `string(byte(30))` | `string(byte(31))` |
 
 ######References:
 1. [Wikipedia ASCII chart](https://en.wikipedia.org/wiki/ASCII#ASCII_control_code_chart)
